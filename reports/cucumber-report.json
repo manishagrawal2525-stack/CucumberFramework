@@ -1,0 +1,139 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "login-functionality;valid-login",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Valid Login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 4049163300
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2317996499
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enter the valid crdentials",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:13"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 222473900
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "user should be logged in",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:21"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 49179899
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "user can see validated the logout link",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:25"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;invalid-login",
+        "keyword": "Scenario",
+        "line": 9,
+        "name": "Invalid login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3593391799
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 10,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2055773900
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 11,
+            "name": "user passing invalid credentials",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:29"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 66516600
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:35"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 22995999
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "user can see the error msg",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:40"
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "login-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Login Functionality",
+    "tags": [],
+    "uri": "features\\login.feature"
+  }
+]
