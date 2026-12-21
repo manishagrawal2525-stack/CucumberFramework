@@ -1,10 +1,9 @@
 
 module.exports = {
   default: {
-    paths: [
-      'features/**/*.feature'
-    ],
-
+    paths: ['features/**/*.feature' ],
+    requireModule: ['ts-node/register'],
+    require: ['step-definitions/**/*.ts'],
     import: [],
 
     requireModule: [

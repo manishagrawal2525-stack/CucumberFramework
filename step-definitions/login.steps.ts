@@ -1,5 +1,7 @@
-import {After, Given, When, Then} from '@cucumber/cucumber';
+import {After, Given, When, Then, setDefaultTimeout} from '@cucumber/cucumber';
 import {Browser, chromium, expect, Page} from '@playwright/test';
+
+setDefaultTimeout(30_000);
 
 let browser: Browser | undefined;
 let page: Page;
@@ -48,3 +50,18 @@ Then('user should be navigated to login page', async function () {
 Then('user can see the error msg', async function () {
 await expect(page.locator("//*[contains(text(),'You must specify a valid username and password.')]")).toBeVisible();
 });
+
+When('user ebter the username as {string}  and password as {string} and click login page', async function (uid, pswd) {
+  await page.locator("//input[@name='user_name']").fill(uid);
+  await page.locator("//input[@name='user_password']").fill(pswd);
+  await page.locator("//input[@name='Login']").click();
+});
+
+Then('verify lead creation with lastname {string} and company {string}', async function (string, string2, dataTable) {
+      const leads = dataTable.hashes();
+
+    for (const lead of leads) {
+    }
+        
+})
+;

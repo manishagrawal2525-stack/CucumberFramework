@@ -4,6 +4,108 @@
     "elements": [
       {
         "description": "",
+        "id": "lead-functionality;valid-login",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Valid Login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3840811099
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:8"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1505162299
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 5,
+            "name": "user enter the valid crdentials",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:23"
+            }
+          },
+          {
+            "result": {
+              "status": "undefined",
+              "duration": 0
+            },
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "lastname",
+                      "company"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "modi",
+                      "BJP"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "Shah",
+                      "BJP"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "verify lead creation with following details"
+          },
+          {
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "user can see validated the logout link",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:35"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 596690899
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "lead-functionality",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Lead Functionality",
+    "tags": [],
+    "uri": "features\\lead.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
         "id": "login-functionality;valid-login",
         "keyword": "Scenario",
         "line": 3,
@@ -12,54 +114,62 @@
           {
             "result": {
               "status": "passed",
-              "duration": 4049163300
+              "duration": 1567583000
             },
             "arguments": [],
             "keyword": "Given ",
             "line": 4,
             "name": "user should be on login page",
             "match": {
-              "location": "step-definitions\\login.steps.ts:5"
+              "location": "step-definitions\\login.steps.ts:8"
             }
           },
           {
             "result": {
               "status": "passed",
-              "duration": 2317996499
+              "duration": 1035362900
             },
             "arguments": [],
             "keyword": "When ",
             "line": 5,
             "name": "user enter the valid crdentials",
             "match": {
-              "location": "step-definitions\\login.steps.ts:13"
+              "location": "step-definitions\\login.steps.ts:23"
             }
           },
           {
             "result": {
               "status": "passed",
-              "duration": 222473900
+              "duration": 132470400
             },
             "arguments": [],
             "keyword": "Then ",
             "line": 6,
             "name": "user should be logged in",
             "match": {
-              "location": "step-definitions\\login.steps.ts:21"
+              "location": "step-definitions\\login.steps.ts:31"
             }
           },
           {
             "result": {
               "status": "passed",
-              "duration": 49179899
+              "duration": 12480700
             },
             "arguments": [],
             "keyword": "And ",
             "line": 7,
             "name": "user can see validated the logout link",
             "match": {
-              "location": "step-definitions\\login.steps.ts:25"
+              "location": "step-definitions\\login.steps.ts:35"
             }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 608133000
+            },
+            "keyword": "After",
+            "hidden": true
           }
         ],
         "tags": [],
@@ -75,57 +185,305 @@
           {
             "result": {
               "status": "passed",
-              "duration": 3593391799
+              "duration": 1941333300
             },
             "arguments": [],
             "keyword": "Given ",
             "line": 10,
             "name": "user should be on login page",
             "match": {
-              "location": "step-definitions\\login.steps.ts:5"
+              "location": "step-definitions\\login.steps.ts:8"
             }
           },
           {
             "result": {
               "status": "passed",
-              "duration": 2055773900
+              "duration": 869831599
             },
             "arguments": [],
             "keyword": "When ",
             "line": 11,
             "name": "user passing invalid credentials",
             "match": {
-              "location": "step-definitions\\login.steps.ts:29"
+              "location": "step-definitions\\login.steps.ts:39"
             }
           },
           {
             "result": {
               "status": "passed",
-              "duration": 66516600
+              "duration": 46564900
             },
             "arguments": [],
             "keyword": "Then ",
             "line": 12,
             "name": "user should be navigated to login page",
             "match": {
-              "location": "step-definitions\\login.steps.ts:35"
+              "location": "step-definitions\\login.steps.ts:45"
             }
           },
           {
             "result": {
               "status": "passed",
-              "duration": 22995999
+              "duration": 7802499
             },
             "arguments": [],
             "keyword": "And ",
             "line": 13,
             "name": "user can see the error msg",
             "match": {
-              "location": "step-definitions\\login.steps.ts:40"
+              "location": "step-definitions\\login.steps.ts:50"
             }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 475232599
+            },
+            "keyword": "After",
+            "hidden": true
           }
         ],
         "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;invalid-login",
+        "keyword": "Scenario Outline",
+        "line": 25,
+        "name": "Invalid login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1527785500
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:8"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 814682399
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user ebter the username as \"Admin1\"  and password as \"admin12\" and click login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:54"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 31872299
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:45"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3986000
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "user can see the error msg",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:50"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 343095999
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@DataDriven",
+            "line": 15
+          },
+          {
+            "name": "@Smoke",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;invalid-login",
+        "keyword": "Scenario Outline",
+        "line": 26,
+        "name": "Invalid login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1353036899
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:8"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 778337400
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user ebter the username as \"admin2\"  and password as \"admin2\" and click login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:54"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 51247500
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:45"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 11370100
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "user can see the error msg",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:50"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 393888699
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@DataDriven",
+            "line": 15
+          },
+          {
+            "name": "@Smoke",
+            "line": 15
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "login-functionality;invalid-login",
+        "keyword": "Scenario Outline",
+        "line": 27,
+        "name": "Invalid login",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1337867399
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "user should be on login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:8"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 710072000
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "user ebter the username as \"admin3\"  and password as \"admin3\" and click login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:54"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 57026999
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 19,
+            "name": "user should be navigated to login page",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:45"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 11354299
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "user can see the error msg",
+            "match": {
+              "location": "step-definitions\\login.steps.ts:50"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 507519800
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@DataDriven",
+            "line": 15
+          },
+          {
+            "name": "@Smoke",
+            "line": 15
+          }
+        ],
         "type": "scenario"
       }
     ],
